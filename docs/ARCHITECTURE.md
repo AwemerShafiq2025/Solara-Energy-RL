@@ -1,7 +1,5 @@
 # Architecture and flowcharts
 
-The current primary interface is the Node.js dashboard, with a read-only Python API. See [NODE_DASHBOARD.md](NODE_DASHBOARD.md) for the implemented web architecture and service contracts. The diagrams below document the preserved Python pipeline and original Streamlit reference.
-
 These diagrams describe the implemented code and saved artifacts. Arrows show data or control flow, not a claim of physical power wiring.
 
 ## 1. Complete system architecture
