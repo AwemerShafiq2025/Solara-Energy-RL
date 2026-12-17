@@ -1,0 +1,31 @@
+SOLARA - COMPLETE PROJECT HANDOVER
+
+Extract the ZIP first. Install Python 3.11+ and Node.js 24 LTS.
+Open PowerShell inside the extracted Solara_Complete_Project folder.
+
+FIRST-TIME SETUP (internet required):
+python -m venv .venv
+.\.venv\Scripts\python -m pip install -r requirements-api.txt
+npm ci --prefix web
+
+RUN DASHBOARD:
+node scripts/dev.mjs
+
+Open http://127.0.0.1:3000 in your browser.
+Keep the terminal open. Ctrl+C stops both services.
+Nine trained models are included. Retraining is not required.
+
+CONTENTS:
+src/, api/, web/, dashboard/: Python RL core and web dashboards.
+data/, models/, results/: dataset, trained models and evaluation results.
+docs/: technical documentation, final report PDFs and viva/demo notes.
+output/presentation/: PowerPoint slides and workflow diagram.
+output/pdf/: study guides and slide speaking scripts.
+output/video/: exported videos and subtitles.
+
+For training, testing and Streamlit dependencies see README.md,
+requirements.txt and requirements-dev.txt.
+
+Virtual environments, node_modules, caches, Git history, Office lock
+files and intermediate video rendering folders are excluded.
+This private handover includes study materials excluded from GitHub.
